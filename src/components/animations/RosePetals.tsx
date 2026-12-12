@@ -1,5 +1,5 @@
 import type { CSSProperties } from 'react';
-import { usePreferredMotion } from '@/src/hooks/usePreferredMotion';
+import { usePreferredMotion } from '@/hooks/usePreferredMotion';
 
 interface PetalSpec {
   id: number;

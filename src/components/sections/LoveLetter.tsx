@@ -1,8 +1,8 @@
 import { motion, AnimatePresence } from 'motion/react';
 import { Heart, ChevronUp, Mail } from 'lucide-react';
-import { SectionHeader } from '@/src/components/common/SectionHeader';
-import { usePreferredMotion } from '@/src/hooks/usePreferredMotion';
-import type { ProposalContentConfig } from '@/src/types/proposal';
+import { SectionHeader } from '@/components/common/SectionHeader';
+import { usePreferredMotion } from '@/hooks/usePreferredMotion';
+import type { ProposalContentConfig } from '@/types/proposal';
 
 interface LoveLetterProps {
   loveLetter: ProposalContentConfig['loveLetter'];

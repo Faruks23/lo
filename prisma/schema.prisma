@@ -1,0 +1,23 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mongodb"
+  url      = env("DATABASE_URL")
+}
+
+model ProposalResponse {
+  id          String   @id @default(auto()) @map("_id") @db.ObjectId
+  partnerName String
+  choice      String
+  createdAt   DateTime @default(now())
+}
+
+model LocationCheckIn {
+  id        String   @id @default(auto()) @map("_id") @db.ObjectId
+  latitude  Float
+  longitude Float
+  ipAddress String
+  createdAt DateTime @default(now())
+}

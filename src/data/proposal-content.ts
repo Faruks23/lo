@@ -1,4 +1,4 @@
-import type { ProposalContentConfig } from '@/src/types/proposal';
+import type { ProposalContentConfig } from '@/types/proposal';
 
 /**
  * সমস্ত ব্যক্তিগত তথ্য, বার্তা ও ছবি এখান থেকে সহজেই পরিবর্তন করা যাবে।
@@ -180,28 +180,28 @@ export const PROPOSAL_CONTENT: ProposalContentConfig = {
     memories: [
       {
         id: 'memory-1',
-        imageUrl: '/src/assets/images/memory_roses_letter_1795546556761.jpg',
+        imageUrl: '/images/memory_roses_letter_1795546556761.jpg',
         alt: 'গোলাপি গোলাপ আর হাতে লেখা চিঠির নমুনা ছবি',
         caption: 'একটি সুন্দর স্মৃতির জন্য ফ্রেম (ব্যক্তিগত ছবি যোগ করা যাবে)',
         date: 'নমুনা ফ্রেম · ০১',
       },
       {
         id: 'memory-2',
-        imageUrl: '/src/assets/images/memory_two_teacups_1795546557320.jpg',
+        imageUrl: '/images/memory_two_teacups_1795546557320.jpg',
         alt: 'জানালার পাশে দুই কাপ গরম চায়ের নমুনা ছবি',
         caption: 'একসাথে চা খাওয়ার প্রিয় কোনো বিকেলের ছবির জন্য জায়গা',
         date: 'নমুনা ফ্রেম · ০২',
       },
       {
         id: 'memory-3',
-        imageUrl: '/src/assets/images/memory_golden_evening_1795546557572.jpg',
+        imageUrl: '/images/memory_golden_evening_1795546557572.jpg',
         alt: 'সোনালি বিকেলে ছায়াঘেরা পথের নমুনা ছবি',
         caption: 'সুন্দর কোনো বিকেলে একসাথে হাঁটার স্মৃতি রাখার ফ্রেম',
         date: 'নমুনা ফ্রেম · ০৩',
       },
       {
         id: 'memory-4',
-        imageUrl: '/src/assets/images/memory_fairylights_night_1795546558479.jpg',
+        imageUrl: '/images/memory_fairylights_night_1795546558479.jpg',
         alt: 'সন্ধ্যায় গোলাপি ফুল আর হালকা আলোর নমুনা ছবি',
         caption: 'ভবিষ্যতের আরও অনেক সুন্দর মুহূর্ত সাজিয়ে রাখার জন্য',
         date: 'নমুনা ফ্রেম · ০৪',

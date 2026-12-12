@@ -1,9 +1,9 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { Heart, Flower2, RotateCcw } from 'lucide-react';
-import { HeartConfetti } from '@/src/components/animations/HeartConfetti';
-import { usePreferredMotion } from '@/src/hooks/usePreferredMotion';
-import type { ProposalContentConfig } from '@/src/types/proposal';
+import { HeartConfetti } from '@/components/animations/HeartConfetti';
+import { usePreferredMotion } from '@/hooks/usePreferredMotion';
+import type { ProposalContentConfig } from '@/types/proposal';
 
 export type ProposalResponseChoice = 'yes' | 'time' | null;
 

@@ -1,10 +1,10 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { Heart, MailOpen } from 'lucide-react';
-import { FloatingHearts } from '@/src/components/animations/FloatingHearts';
-import { RosePetals } from '@/src/components/animations/RosePetals';
-import { usePreferredMotion } from '@/src/hooks/usePreferredMotion';
-import type { ProposalContentConfig } from '@/src/types/proposal';
+import { FloatingHearts } from '@/components/animations/FloatingHearts';
+import { RosePetals } from '@/components/animations/RosePetals';
+import { usePreferredMotion } from '@/hooks/usePreferredMotion';
+import type { ProposalContentConfig } from '@/types/proposal';
 
 interface WelcomeScreenProps {
   welcome: ProposalContentConfig['welcome'];

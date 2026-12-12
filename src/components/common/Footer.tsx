@@ -1,7 +1,7 @@
 import { motion } from 'motion/react';
 import { Heart } from 'lucide-react';
-import { usePreferredMotion } from '@/src/hooks/usePreferredMotion';
-import type { ProposalContentConfig } from '@/src/types/proposal';
+import { usePreferredMotion } from '@/hooks/usePreferredMotion';
+import type { ProposalContentConfig } from '@/types/proposal';
 
 interface FooterProps {
   footer: ProposalContentConfig['footer'];

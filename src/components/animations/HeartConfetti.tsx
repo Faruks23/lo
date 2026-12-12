@@ -1,5 +1,5 @@
 import { motion, AnimatePresence } from 'motion/react';
-import { usePreferredMotion } from '@/src/hooks/usePreferredMotion';
+import { usePreferredMotion } from '@/hooks/usePreferredMotion';
 
 interface HeartConfettiProps {
   active: boolean;

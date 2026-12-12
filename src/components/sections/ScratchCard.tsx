@@ -1,9 +1,9 @@
 import { useRef, useEffect, useState, useCallback, type PointerEvent } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { Heart, Sparkles, RotateCcw, Eye } from 'lucide-react';
-import { SectionHeader } from '@/src/components/common/SectionHeader';
-import { usePreferredMotion } from '@/src/hooks/usePreferredMotion';
-import type { ProposalContentConfig } from '@/src/types/proposal';
+import { SectionHeader } from '@/components/common/SectionHeader';
+import { usePreferredMotion } from '@/hooks/usePreferredMotion';
+import type { ProposalContentConfig } from '@/types/proposal';
 
 interface ScratchCardProps {
   scratchCard: ProposalContentConfig['scratchCard'];

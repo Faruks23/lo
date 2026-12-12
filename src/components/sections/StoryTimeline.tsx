@@ -1,9 +1,9 @@
 import { useState } from 'react';
 import { motion } from 'motion/react';
 import { Heart, ImageIcon } from 'lucide-react';
-import { SectionHeader } from '@/src/components/common/SectionHeader';
-import { usePreferredMotion } from '@/src/hooks/usePreferredMotion';
-import type { ProposalContentConfig, TimelineEntry } from '@/src/types/proposal';
+import { SectionHeader } from '@/components/common/SectionHeader';
+import { usePreferredMotion } from '@/hooks/usePreferredMotion';
+import type { ProposalContentConfig, TimelineEntry } from '@/types/proposal';
 
 interface StoryTimelineProps {
   timelineSection: ProposalContentConfig['timelineSection'];

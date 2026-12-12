@@ -1,5 +1,5 @@
 import { motion } from 'motion/react';
-import { usePreferredMotion } from '@/src/hooks/usePreferredMotion';
+import { usePreferredMotion } from '@/hooks/usePreferredMotion';
 
 export function RomanticHeartSvg() {
   const prefersReduced = usePreferredMotion();

@@ -1,8 +1,8 @@
 import { motion } from 'motion/react';
 import { ArrowDown } from 'lucide-react';
-import { RomanticHeartSvg } from '@/src/components/animations/RomanticHeartSvg';
-import { usePreferredMotion } from '@/src/hooks/usePreferredMotion';
-import type { ProposalContentConfig } from '@/src/types/proposal';
+import { RomanticHeartSvg } from '@/components/animations/RomanticHeartSvg';
+import { usePreferredMotion } from '@/hooks/usePreferredMotion';
+import type { ProposalContentConfig } from '@/types/proposal';
 
 interface RomanticIntroductionProps {
   introduction: ProposalContentConfig['introduction'];

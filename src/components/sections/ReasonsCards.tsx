@@ -12,9 +12,9 @@ import {
   Clock,
   Feather,
 } from 'lucide-react';
-import { SectionHeader } from '@/src/components/common/SectionHeader';
-import { usePreferredMotion } from '@/src/hooks/usePreferredMotion';
-import type { ProposalContentConfig, SpecialCardItem, ReasonSlide } from '@/src/types/proposal';
+import { SectionHeader } from '@/components/common/SectionHeader';
+import { usePreferredMotion } from '@/hooks/usePreferredMotion';
+import type { ProposalContentConfig, SpecialCardItem, ReasonSlide } from '@/types/proposal';
 
 interface ReasonsCardsProps {
   specialSection: ProposalContentConfig['specialSection'];
