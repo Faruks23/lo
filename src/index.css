@@ -1,0 +1,134 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Hind Siliguri", "Noto Sans Bengali", system-ui, sans-serif;
+  --font-body: "Noto Sans Bengali", "Hind Siliguri", system-ui, sans-serif;
+  --font-handwritten: "Atma", "Hind Siliguri", cursive, sans-serif;
+
+  --color-blush-50: #fff8f9;
+  --color-blush-100: #fff0f3;
+  --color-blush-200: #ffe1e8;
+  --color-rose-brand: #e04f6d;
+  --color-crimson-deep: #9f1239;
+  --color-cream-paper: #fffdf9;
+  --color-lavender-soft: #f6f1ff;
+  --color-ink-primary: #2b1920;
+  --color-ink-muted: #6e4e58;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    color: var(--color-ink-primary);
+    background-color: var(--color-blush-50);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+.font-handwritten {
+  font-family: var(--font-handwritten);
+}
+
+.font-display-bn {
+  font-family: var(--font-display);
+}
+
+/* Soft safe-area spacing for modern mobile devices */
+.pb-safe {
+  padding-bottom: max(1rem, env(safe-area-inset-bottom));
+}
+
+.pt-safe {
+  padding-top: max(0.75rem, env(safe-area-inset-top));
+}
+
+/* Delicate stationery paper texture for the love letter */
+.letter-paper {
+  background-color: #fffdf8;
+  background-image:
+    linear-gradient(to bottom, rgba(224, 79, 109, 0.045) 1px, transparent 1px),
+    radial-gradient(circle at top right, rgba(255, 225, 232, 0.45), transparent 55%);
+  background-size: 100% 2.15rem, 100% 100%;
+}
+
+/* GPU-composited ambient petal & heart keyframes */
+@keyframes floatUpGentle {
+  0% {
+    transform: translate3d(0, 12vh, 0) scale(0.85) rotate(0deg);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.55;
+  }
+  85% {
+    opacity: 0.45;
+  }
+  100% {
+    transform: translate3d(var(--drift-x, 18px), -105vh, 0) scale(1.08) rotate(var(--rot-end, 14deg));
+    opacity: 0;
+  }
+}
+
+@keyframes petalFallSlow {
+  0% {
+    transform: translate3d(0, -10vh, 0) rotate(0deg);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.72;
+  }
+  50% {
+    transform: translate3d(var(--sway-x, 26px), 48vh, 0) rotate(140deg);
+    opacity: 0.65;
+  }
+  88% {
+    opacity: 0.45;
+  }
+  100% {
+    transform: translate3d(calc(var(--sway-x, 26px) * -0.6), 108vh, 0) rotate(290deg);
+    opacity: 0;
+  }
+}
+
+@keyframes pulseSoft {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.7;
+  }
+  50% {
+    transform: scale(1.07);
+    opacity: 1;
+  }
+}
+
+.animate-float-up {
+  animation: floatUpGentle var(--duration, 16s) linear infinite;
+  animation-delay: var(--delay, 0s);
+  will-change: transform, opacity;
+}
+
+.animate-petal-fall {
+  animation: petalFallSlow var(--duration, 18s) ease-in-out infinite;
+  animation-delay: var(--delay, 0s);
+  will-change: transform, opacity;
+}
+
+.animate-pulse-soft {
+  animation: pulseSoft 3.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-float-up,
+  .animate-petal-fall,
+  .animate-pulse-soft {
+    animation: none !important;
+  }
+}
