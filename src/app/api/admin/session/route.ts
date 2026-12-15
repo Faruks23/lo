@@ -8,7 +8,7 @@ import {
 } from '@/lib/admin-auth';
 
 function isAdminEnabled() {
-  return process.env.NODE_ENV === 'development' && process.env.NEXT_PUBLIC_ENABLE_LOCATION_TESTING === 'true';
+  return process.env.NODE_ENV === 'production' && process.env.NEXT_PUBLIC_ENABLE_LOCATION_TESTING === 'true';
 }
 
 export async function POST(request: Request) {
