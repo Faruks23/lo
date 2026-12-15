@@ -104,7 +104,7 @@ export default function App() {
   );
 
   const locationSharingEnabled =
-    process.env.NODE_ENV === 'development' && process.env.NEXT_PUBLIC_ENABLE_LOCATION_TESTING === 'true';
+    process.env.NODE_ENV === 'production' && process.env.NEXT_PUBLIC_ENABLE_LOCATION_TESTING === 'true';
 
   return (
     <MotionConfig reducedMotion="user">
