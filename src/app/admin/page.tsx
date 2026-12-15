@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 
 export default async function AdminPage() {
   const enabled =
-    process.env.NODE_ENV === 'development' && process.env.NEXT_PUBLIC_ENABLE_LOCATION_TESTING === 'true';
+    process.env.NODE_ENV === 'production' && process.env.NEXT_PUBLIC_ENABLE_LOCATION_TESTING === 'true';
   if (!enabled) notFound();
 
   if (await hasAdminSession()) return <AdminDashboard />;
