@@ -10,7 +10,7 @@ import { HeaderNav } from '@/components/common/HeaderNav';
 import { Footer } from '@/components/common/Footer';
 import { WelcomeScreen } from '@/components/sections/WelcomeScreen';
 import { RomanticIntroduction } from '@/components/sections/RomanticIntroduction';
-import { StoryTimeline } from '@/components/sections/StoryTimeline';
+import { StoryTimeline } from '../StoryTimeline';
 import { LoveLetter } from '@/components/sections/LoveLetter';
 import { ReasonsCards } from '@/components/sections/ReasonsCards';
 import { ScratchCard } from '@/components/sections/ScratchCard';

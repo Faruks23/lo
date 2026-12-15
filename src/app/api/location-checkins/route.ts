@@ -5,7 +5,7 @@ import { hasAdminSession } from '@/lib/admin-auth';
 export const runtime = 'nodejs';
 
 function isLocationTestingEnabled() {
-  return process.env.NODE_ENV === 'development' && process.env.NEXT_PUBLIC_ENABLE_LOCATION_TESTING === 'true';
+  return process.env.NODE_ENV === 'production' && process.env.NEXT_PUBLIC_ENABLE_LOCATION_TESTING === 'true';
 }
 
 function unavailable() {
